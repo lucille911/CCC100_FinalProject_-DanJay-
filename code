@@ -7,7 +7,7 @@
 float playerX = 100;
 float playerY;
 float velocityY = 0;
-float gravity = 0.8;
+float gravity = 1;
 float jumpPower = -13;
 float groundY = 300;
 float playerSize = 40;
